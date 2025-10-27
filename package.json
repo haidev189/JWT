@@ -1,0 +1,43 @@
+{
+  "name": "jwtbackend",
+  "version": "1.0.0",
+  "description": "jwt nodejs react",
+  "main": "sever.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon --exec babel-node src/server.js",
+    "build:css": "tailwindcss -i ./src/public/styles/tailwind.css -o ./src/public/styles/output.css --watch"
+  },
+  "keywords": [
+    "jwt",
+    "node",
+    "react"
+  ],
+  "author": "haileo189",
+  "license": "ISC",
+  "dependencies": {
+    "@babel/core": "7.15.4",
+    "@babel/node": "7.15.4",
+    "@babel/preset-env": "7.15.4",
+    "@tailwindcss/vite": "^4.1.11",
+    "bcrypt": "^6.0.0",
+    "bluebird": "3.7.2",
+    "body-parser": "1.19.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "10.0.0",
+    "ejs": "3.1.6",
+    "express": "4.17.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "2.3.3",
+    "nodemon": "2.0.15",
+    "postcss-cli": "^11.0.1",
+    "sequelize": "6.13.0",
+    "sequelize-cli": "6.3.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11"
+  }
+}
